@@ -8,7 +8,7 @@
 </head>
 <body>
     <header>
-        <h1>Sportello Digitale</h1>
+        <h1>Sportello Online</h1>
         <h2>Comune di Rivabella</h2>
     </header>
 
@@ -18,9 +18,9 @@
 
         <h3>Uffici disponibili:</h3>
         <ul>
-            <li><strong>Anagrafe</strong> - Certificati, carte d'identità, stato civile</li>
-            <li><strong>Tributi</strong> - IMU, TARI, altre imposte comunali</li>
-            <li><strong>URP</strong> - Ufficio Relazioni con il Pubblico</li>
+            <li><strong>Anagrafe</strong></li>
+            <li><strong>Tributi</strong></li>
+            <li><strong>URP</strong></li>
         </ul>
 
         <a href="index.php?page=prenota">

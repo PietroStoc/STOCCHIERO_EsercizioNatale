@@ -9,7 +9,7 @@
 <body>
     <header>
         <h1>Verifica Prenotazione</h1>
-        <a href="index.php">← Torna alla home</a>
+        <a href="index.php">Torna alla home</a>
     </header>
 
     <main>
